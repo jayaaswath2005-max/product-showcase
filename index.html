@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClickBUY – Product Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">ClickBUY</h1>
+      <input type="text" id="search" placeholder="Search products..." aria-label="Search products" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters">
+      <div id="category-filters" class="category-filters"></div>
+    </section>
+
+    <section id="product-grid" class="product-grid"></section>
+    <p id="empty-msg" hidden>No products found.</p>
+  </main>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
